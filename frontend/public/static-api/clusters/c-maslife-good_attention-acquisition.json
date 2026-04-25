@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-acquisition",
+    "brand": "MASLIFE",
+    "service_type": "customer_support",
+    "issue_area": "sales",
+    "main_topic": "good_attention",
+    "customer_stage": "acquisition",
+    "cluster_label": "Atención personalizada y profesional que fideliza clientes",
+    "review_count": 6,
+    "avg_rating": 5.0,
+    "avg_severity_score": 1.0,
+    "impact_score": 5.93,
+    "priority_rank": 37,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-3359-5bf287",
+      "google_reviews:gm-granada-2367-5bf287",
+      "google_reviews:gm-granada-3426-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-3359-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Fran me atendio todo , hojola se quedara en motril para siempre es un profesional de verdad",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Motril",
+      "review_date": "2025-08-26",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2367-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Recomiendo la atención de Karen, siempre te recomiendo lo mejor para ti",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2023-04-24",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-3426-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Me he cambiado de compañía y la atención ha sido maravillosa",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Motril",
+      "review_date": "2025-04-23",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "62cf2aa2-1e8f-4d0b-9345-27455ed7bddd",
+      "cluster_id": "c-maslife-good_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "marketing",
+      "title": "Preguntas frecuentes sobre la atención al cliente",
+      "description": "",
+      "generated_content": "Pregunta: ¿Cómo puedo asegurar una atención personalizada y profesional al contratar mis servicios?\nRespuesta: En MASLIFE, nos enorgullecemos de ofrecer un servicio de atención al cliente cercano y profesional. Nuestros agentes están formados para entender tus necesidades y ofrecerte las mejores soluciones, como Fran y Karen, quienes han sido destacados por su excelente labor. Al contactarnos, puedes esperar una atención que te recomendará lo mejor para ti.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:25.067449Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "a04c988d-5b4a-4c83-b665-0438fa80b696",
+      "cluster_id": "c-maslife-good_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy para destacar la atención personalizada",
+      "description": "",
+      "generated_content": "Texto actual: Contrata nuestros servicios de telecomunicaciones.\nNuevo texto sugerido: Únete a MASLIFE y experimenta una atención personalizada y profesional. Te asesoramos para que elijas lo mejor para ti.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:25.067449Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "bb9a810d-e94f-4bbb-856a-eb8345bba78b",
+      "cluster_id": "c-maslife-good_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Gancho publicitario para destacar la atención",
+      "description": "",
+      "generated_content": "Atención que te entiende y te recomienda lo mejor. ¡Bienvenido a MASLIFE!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:25.067449Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "6d3fb567-18cd-491c-82a4-941b6edc1e4a",
+      "cluster_id": "c-maslife-good_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Programa de reconocimiento para agentes destacados",
+      "description": "Implementar un programa de reconocimiento y recompensa para agentes como Fran y Karen que demuestran consistentemente un alto nivel de profesionalismo y atención personalizada, incentivando a otros a seguir su ejemplo.",
+      "generated_content": "",
+      "why_now": "El feedback positivo recurrente sobre la atención personalizada indica una oportunidad para reforzar y escalar estas buenas prácticas.",
+      "expected_impact": "Aumento de la satisfacción del cliente y la fidelización, así como la mejora del clima laboral y la motivación del equipo de atención.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:25.067449Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "use_bigquery": false,
+  "use_vertex": true,
+  "project_id": "sidn-genaiarena-sandbox",
+  "dataset": "feedback2action_granada",
+  "llm_model": "gemini-2.5-flash-lite",
+  "mode": "vertex"
+}

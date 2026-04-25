@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-daily_use",
+    "brand": "MASLIFE",
+    "service_type": "customer_support",
+    "issue_area": "store_experience",
+    "main_topic": "good_attention",
+    "customer_stage": "daily_use",
+    "cluster_label": "Atención excelente, personal amable y muy eficiente",
+    "review_count": 19,
+    "avg_rating": 4.95,
+    "avg_severity_score": 1.0,
+    "impact_score": 9.03,
+    "priority_rank": 24,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-1449-5bf287",
+      "google_reviews:gm-granada-1233-5bf287",
+      "google_reviews:gm-granada-824-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-1449-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 4,
+      "review_text": "Isabel amable profesional y simpática",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-06-27",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1233-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Chica todoterreno donde las haya!! 4 clientes a la vez y todos mayores. Una ambilidad, paciencia y cariño al hablarles que ya quisieran muchos!! Te informa de promos, opciones para ahorrar, vamos recomendable 500%. Encantadora y super super eficiente!!",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-05-28",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-824-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Si se pudiera dar un 10 en atención al público, seguro que se la daría a Félix. Las compañías deberían saber que es con personas como él las que fidelizan clientes y no ofertas que no interesan o teléfonos impersonales",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2024-04-23",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "c337e908-5b26-475e-91cc-49c845a697ad",
+      "cluster_id": "c-maslife-good_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "CX",
+      "title": "Cómo el personal de MASLIFE garantiza una atención excelente",
+      "description": "",
+      "generated_content": "¿Qué hace que la atención al cliente en MASLIFE sea tan buena?\nNuestros agentes, como Isabel y Félix, destacan por su amabilidad, profesionalidad, paciencia y eficiencia. Se esfuerzan por informar sobre promociones y opciones de ahorro, asegurando una experiencia positiva y personalizada para cada cliente, incluso en situaciones complejas.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:14.094859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "89d2fa36-5558-4660-bee2-e330d96d9ac8",
+      "cluster_id": "c-maslife-good_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy para destacar la atención al cliente",
+      "description": "",
+      "generated_content": "En MASLIFE, nuestro equipo, como Isabel y Félix, no solo te ofrece las mejores tarifas y dispositivos, sino una atención cercana, profesional y eficiente. Te ayudamos a encontrar las promos que te interesan y a ahorrar, porque tu satisfacción es nuestra prioridad. ¡Descubre la diferencia de un trato que fideliza!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:14.094859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "3c49d688-27ea-4011-8703-b9bb376b3d60",
+      "cluster_id": "c-maslife-good_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Anuncio corto destacando la atención",
+      "description": "",
+      "generated_content": "En MASLIFE, te atendemos con amabilidad y eficiencia. ¡Descubre la diferencia!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:14.094859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "1f403362-2dd6-4ec0-879f-25e51ffd1aca",
+      "cluster_id": "c-maslife-good_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Programa de reconocimiento para agentes destacados",
+      "description": "Implementar un programa de reconocimiento y recompensa para agentes como Isabel y Félix, que reciben menciones específicas por su amabilidad, paciencia y eficiencia. Esto podría incluir bonos, días libres adicionales o formación especializada.",
+      "generated_content": "",
+      "why_now": "El feedback positivo recurrente sobre la calidad humana y profesional del personal es una oportunidad clara para reforzar y motivar al equipo, asegurando la continuidad de esta experiencia diferencial.",
+      "expected_impact": "Aumento de la satisfacción y lealtad del cliente, mejora de la moral y retención del personal, y diferenciación de la marca MASLIFE en el mercado por su excelente servicio.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:14.094859Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

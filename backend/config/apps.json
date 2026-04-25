@@ -1,0 +1,52 @@
+{
+  "comment": "Catalogue of MasOrange group apps across Google Play and Apple App Store. Each brand lists its principal + secondary apps. The ingestor iterates over this file and pulls reviews per app.",
+  "brands": {
+    "Orange": {
+      "google_play": [
+        {"package": "com.orange.miorange",        "app_name": "Mi Orange",            "primary": true},
+        {"package": "com.orange.es.orangetv",     "app_name": "Orange TV",            "primary": false},
+        {"package": "com.orange.es.androidtv",    "app_name": "Orange TV Android TV", "primary": false},
+        {"package": "com.orange.es.mimandotv",    "app_name": "Mi Mando Orange TV",   "primary": false},
+        {"package": "com.orange.es.smarthome",    "app_name": "Smart Home Orange",    "primary": false}
+      ],
+      "app_store": [
+        {"track_id": "379866108",  "bundle_id": "com.orange.sp.miorange",  "app_name": "Mi Orange",          "primary": true},
+        {"track_id": "690042828",  "bundle_id": "com.orange.sp.tve",       "app_name": "Orange TV",          "primary": false},
+        {"track_id": "6746732998", "bundle_id": "com.orange.sp.mimando",   "app_name": "Mi Mando Orange TV", "primary": false}
+      ]
+    },
+    "Jazztel": {
+      "google_play": [
+        {"package": "com.orange.bluu.jazztel",    "app_name": "Mi Jazztel",             "primary": true},
+        {"package": "com.jazztel.es.jazzteltv",   "app_name": "Jazztel TV",             "primary": false},
+        {"package": "com.jazztel.es.androidtv",   "app_name": "Jazztel TV Android TV",  "primary": false}
+      ],
+      "app_store": [
+        {"track_id": "1264689297", "bundle_id": "com.orange.sp.jazztel",    "app_name": "Mi Jazztel",  "primary": true},
+        {"track_id": "1619201489", "bundle_id": "com.orange.sp.jazzteltv",  "app_name": "Jazztel TV",  "primary": false}
+      ]
+    },
+    "Yoigo": {
+      "google_play": [
+        {"package": "com.yoigo.miyoigo",               "app_name": "Mi Yoigo",              "primary": true},
+        {"package": "com.yoigo.yoigotv.mobile",        "app_name": "Yoigo TV",              "primary": false},
+        {"package": "com.yoigo.yoigotv.androidtv",     "app_name": "Yoigo TV Android TV",   "primary": false}
+      ],
+      "app_store": [
+        {"track_id": "1055643389", "bundle_id": "com.miyoigo",                "app_name": "Mi Yoigo", "primary": true},
+        {"track_id": "6599850088", "bundle_id": "com.yoigo.yoigotv.mobile",   "app_name": "Yoigo TV", "primary": false}
+      ]
+    },
+    "MasMovil": {
+      "google_play": [
+        {"package": "com.masmovil.masmovil",              "app_name": "Mi MasMovil",             "primary": true},
+        {"package": "com.masmovil.masmoviltv.mobile",     "app_name": "MasMovil TV",             "primary": false},
+        {"package": "com.masmovil.masmoviltv.androidtv",  "app_name": "MasMovil TV Android TV",  "primary": false}
+      ],
+      "app_store": [
+        {"track_id": "734337851",  "bundle_id": "com.masmovil.masmovil",             "app_name": "Mi MasMovil", "primary": true},
+        {"track_id": "6599849884", "bundle_id": "com.masmovil.masmoviltv.mobile",    "app_name": "MasMovil TV", "primary": false}
+      ]
+    }
+  }
+}

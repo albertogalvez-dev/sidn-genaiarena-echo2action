@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_price-acquisition",
+    "brand": "MASLIFE",
+    "service_type": "general",
+    "issue_area": "sales",
+    "main_topic": "good_price",
+    "customer_stage": "acquisition",
+    "cluster_label": "Buenos precios y ofertas, atención excelente",
+    "review_count": 17,
+    "avg_rating": 5.0,
+    "avg_severity_score": 1.0,
+    "impact_score": 8.96,
+    "priority_rank": 29,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-1177-5bf287",
+      "google_reviews:gm-granada-1159-5bf287",
+      "google_reviews:gm-granada-2365-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-1177-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "El servicio fue fantástico. Mi español es malo, pero Félix se portó de maravilla hablando conmigo en inglés. Los mejores precios que encontré en Granada.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2026-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1159-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Me han pasado mi servicio de luz a Yoigo y me voy a ahorrar un dinerito todos los meses.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2026-04-18",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2365-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Super recomendado, buenas ofertas y promociones. Excelente servicio y atención.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2023-04-24",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "757497e8-be73-40f7-9206-f8ba4f15621a",
+      "cluster_id": "c-maslife-good_price-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "marketing",
+      "title": "Preguntas frecuentes sobre precios y atención al cliente",
+      "description": "",
+      "generated_content": "Pregunta: ¿Ofrecen buenos precios y promociones?\nRespuesta: Sí, nuestros clientes destacan nuestros buenos precios y ofertas, como se puede ver en reseñas como: 'Los mejores precios que encontré en Granada.' y 'Super recomendado, buenas ofertas y promociones.'\n\nPregunta: ¿Cómo es la atención al cliente?\nRespuesta: La atención al cliente es excelente. Los clientes mencionan: 'El servicio fue fantástico.' y 'Excelente servicio y atención.' Incluso ofrecemos soporte en inglés si es necesario, como indica un cliente: 'Mi español es malo, pero Félix se portó de maravilla hablando conmigo en inglés.'",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:16.560478Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "fa3bf0e1-6eb4-4751-b7f9-8ebc95502b50",
+      "cluster_id": "c-maslife-good_price-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy para destacar precios y atención",
+      "description": "",
+      "generated_content": "Texto actual: 'Contrata nuestros servicios.'\nNuevo texto sugerido: '¡Ahorra dinero con nuestras ofertas! Disfruta de la mejor atención al cliente, incluso en inglés. Contrata ahora y comprueba por qué somos los mejor valorados.'",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:16.560478Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "20ac29d7-0d5e-4cbd-9305-ccc0dfd034c3",
+      "cluster_id": "c-maslife-good_price-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Gancho publicitario para atraer nuevos clientes",
+      "description": "",
+      "generated_content": "¡Los mejores precios y atención en Granada! Ahorra y disfruta.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:16.560478Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "d5e55c7b-274a-458f-b488-3753850cbf73",
+      "cluster_id": "c-maslife-good_price-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Reconocimiento y recompensa a Félix por su atención multilingüe",
+      "description": "Dado que Félix ha sido mencionado específicamente por su excelente atención en inglés, lo que facilita la adquisición de clientes con barreras idiomáticas, se recomienda reconocer su labor. Esto puede incluir un incentivo económico, un reconocimiento público dentro de la empresa o formación adicional en atención al cliente multilingüe.",
+      "generated_content": "",
+      "why_now": "La reseña específica sobre Félix y su atención en inglés es una oportunidad inmediata para reforzar la cultura de servicio al cliente y fidelizar a un empleado clave.",
+      "expected_impact": "Aumento de la satisfacción del empleado, mejora continua en la atención a clientes internacionales y potencial de viralización positiva de la experiencia del cliente.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:16.560478Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

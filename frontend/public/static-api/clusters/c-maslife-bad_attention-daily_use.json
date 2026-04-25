@@ -1,0 +1,142 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-bad_attention-daily_use",
+    "brand": "MASLIFE",
+    "service_type": "store",
+    "issue_area": "store_experience",
+    "main_topic": "bad_attention",
+    "customer_stage": "daily_use",
+    "cluster_label": "Mala atención y falta de respeto de algunos empleados",
+    "review_count": 20,
+    "avg_rating": 1.4,
+    "avg_severity_score": 2.5,
+    "impact_score": 26.563,
+    "priority_rank": 1,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-1102-5bf287",
+      "google_reviews:gm-granada-1909-5bf287",
+      "google_reviews:gm-granada-2055-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "high",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-1102-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "Compre un teléfono para una persona mayor de 45€, lo compre un día por la tarde, y al día siguiente llame por teléfono puesto que lo probamos y vimos que las letras no podían ponerse en tamaño grande y no le servía, al hablar con uno de los empleados que tiene ( muy amable por cierto aunque él diga que está muy verde) me dijo después de mantener conversación telefónica con este individuo, que si se podía devolver, esa misma tarde, acerque el telefono, cierto es que de quitarle la pegatina la caja se rompió un poco, y el empleado me dijo, que no se podía devolver. Quede en volver cuando estuviese el jefe o dueño o lo que sea, y después de pasarme dos tardes y encontrarme la tienda cerrada, ayer por fin consigo hablar con el. Me comenta los motivos por los que no puede devolver el telefono, cosa que hasta comprendo, pero al decirme que si me lo devolvían y ya otro familiar comprar otro, no tengo nada que hacer con 45€ en esa tienda. Me dice que me pase a lo largo de la tarde a que me dé mi dinero, pero que vaya con 5€ que él no va a salir a cambiar. Al día siguiente, se acerca una compañera mia a por el dinero ya que yo me encontraba trabajando y de muy malas maneras y hablándole mal de mí le devuelve el dinero. Llamo por teléfono para preguntarle si tiene algún problema conmigo personal, y me dice que mis maneras fueron malas, cuando yo de las 5 veces por lo menos que he ido, no he tenido ningún problema. Por supuesto, me ha colgado el teléfono. Ya me advirtieron, que este señor es un mal educado. No critique tanto a sus empleados, y de móviles sabrá usted mucho, pero aver si se le pega algo de educación de ellos.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2023-04-24",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1909-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "El hombre que atiende fue muy mal educado conmigo, solo fui a preguntar si ahí me podían activar la e-sim y me dijo “no lo sé” mientras seguía atendiendo a dos personas. Después me dijo: “lo voy a mirar, pero como si se pueda son 7 euros y pico la activación” A lo que yo le contesté preguntando: “por qué cobran?” (Mi duda surgió porque he estado en dos compañías antes y no me la han cobrado, incluso es un trámite online muy sencillo” A lo que me contestó muy mal educado, con un tono altanero y burlón: “ah y yo que se? Si quieres te doy el número de mi jefe y se lo preguntas, yo aquí no pongo los precios” Todo esto, mientras seguía atendiendo dos personas que igual se quedaron a cuadros con su respuesta. No entiendo su reacción y por qué me habló de esa forma, no tenía por qué contestarme con esos comentarios a una pregunta tan válida como la mía. Me parece una actitud completamente irrespetuosa, descortés y su educación deja muchísimo que desear.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-12-24",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2055-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "Malísima experiencia en esta tienda con respecto a la educacion del jefe ya que brillaba por su ausencia. Me ha tratado sin respeto y con mucha chulería. Sin embargo, la muchacha que hay trabajando allí es un encanto. Mala suerte la mía de aparecer cuando estaba “el jefe” allí. Aquí hasta el más tonto hace relojes.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2019-04-25",
+      "severity": "high"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "3b981f49-5db7-49b9-b590-be0dbaa4d27a",
+      "cluster_id": "c-maslife-bad_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "marketing",
+      "title": "Política de Devoluciones y Cambios",
+      "description": "",
+      "generated_content": "Pregunta: ¿Puedo devolver un teléfono móvil si no cumple mis expectativas?\nRespuesta: Sí, puedes devolver un teléfono móvil dentro de un plazo determinado si no cumple tus expectativas. Es importante que el producto se encuentre en su estado original y conserve su embalaje y accesorios. Te recomendamos consultar las condiciones específicas de devolución en nuestra web o preguntar en tienda.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:09.049585Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "65ee84d1-5b8d-4960-9be3-adedaae0b421",
+      "cluster_id": "c-maslife-bad_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "CX",
+      "title": "Mejora de Mensajes en Tienda",
+      "description": "",
+      "generated_content": "En MASLIFE, valoramos a cada cliente. Nuestro equipo está capacitado para ofrecerte una atención amable, respetuosa y eficiente. Si tienes alguna duda o necesitas ayuda, no dudes en consultarnos. Estamos aquí para ayudarte.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:09.049585Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "944b4834-adf2-434f-a850-a9d9283ed5c0",
+      "cluster_id": "c-maslife-bad_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Atención al Cliente MASLIFE",
+      "description": "",
+      "generated_content": "En MASLIFE, tu experiencia es lo primero. Atención amable y resolutiva.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:09.049585Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "68840cb9-fa8a-4360-bcce-1ebc2a195608",
+      "cluster_id": "c-maslife-bad_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Formación en Atención al Cliente y Protocolos de Resolución",
+      "description": "Implementar un programa de formación continua para todo el personal de tienda enfocado en habilidades de comunicación, empatía, resolución de conflictos y conocimiento de productos y servicios. Incluir sesiones específicas sobre el manejo de devoluciones y cambios, y la importancia de un trato respetuoso y profesional, especialmente con colectivos vulnerables como personas mayores.",
+      "generated_content": "",
+      "why_now": "El cluster muestra un patrón de 20 reseñas en 12 meses con un rating medio de 1.4, indicando una insatisfacción recurrente y significativa con la atención recibida, incluyendo falta de respeto y mala educación por parte de algunos empleados. La severidad media de 2.5 subraya la urgencia de abordar este problema para evitar un mayor deterioro de la reputación y la experiencia del cliente.",
+      "expected_impact": "Reducción de reseñas negativas relacionadas con la atención al cliente, mejora del rating medio del cluster, aumento de la satisfacción y lealtad del cliente, y fortalecimiento de la imagen de marca de MASLIFE como un operador que valora y respeta a sus clientes.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:09.049585Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "b711deb0-5d99-4cb3-9e44-efd0fd8a2023",
+      "cluster_id": "c-maslife-bad_attention-daily_use",
+      "brand": "MASLIFE",
+      "action_type": "public_reply",
+      "business_area_owner": "CX",
+      "title": "Respuesta Pública a Reseñas Negativas",
+      "description": "",
+      "generated_content": "Lamentamos sinceramente que tu experiencia en nuestra tienda no haya sido la esperada. En MASLIFE, nos esforzamos por ofrecer un servicio de calidad y un trato respetuoso a todos nuestros clientes. Tomamos nota de tus comentarios y vamos a revisar internamente lo sucedido para asegurar que situaciones como esta no se repitan. Agradecemos tu feedback, ya que nos ayuda a mejorar.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 5,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:09.049585Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "brand": "all",
+  "days": 365,
+  "n_feedback": 1423,
+  "avg_rating": 4.08,
+  "pct_negative": 0.103,
+  "pct_positive": 0.867,
+  "top_main_topic": "billing_error",
+  "top_topic": "billing_error",
+  "severity_split": {
+    "critical": 58,
+    "high": 89,
+    "medium": 132,
+    "low": 1144
+  },
+  "top_topic_label": "Errores de facturación",
+  "dataset_includes_synthetic": true,
+  "synthetic_count": 80,
+  "retail_highlight": {
+    "main_topic": "bad_attention",
+    "topic_label": "Mala atención",
+    "cluster_label": "Mala atención y falta de respeto de algunos empleados",
+    "review_count": 20,
+    "avg_rating": 1.4,
+    "avg_severity_score": 2.5,
+    "severity": "high",
+    "impact_score": 26.56,
+    "touchpoint": "physical_store"
+  },
+  "territory": "Granada",
+  "window_label": "últimos 12 meses",
+  "sources_active": 3
+}

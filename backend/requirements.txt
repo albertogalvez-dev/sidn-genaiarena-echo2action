@@ -1,0 +1,23 @@
+# ============================================================================
+# FeedBack2Action · backend deps
+# Pinned to avoid pip resolver timeouts with google-cloud-aiplatform.
+# ============================================================================
+
+# --- Core API -----------------------------------------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+python-multipart==0.0.20
+
+# --- Collectors ---------------------------------------------------------
+cloudscraper==1.2.71
+google-play-scraper==1.2.7
+
+# --- Geocoding (Nominatim) ----------------------------------------------
+requests==2.32.3
+
+# --- GCP (only active when USE_BIGQUERY=true / USE_VERTEX=true) ---------
+# Pinned versions that resolve fast together (tested 2026-04).
+google-cloud-bigquery==3.27.0
+google-cloud-aiplatform==1.74.0
+# vertexai is re-exported from google-cloud-aiplatform >=1.60, no separate pin needed.

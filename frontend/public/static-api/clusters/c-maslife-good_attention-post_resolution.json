@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-post_resolution",
+    "brand": "MASLIFE",
+    "service_type": "mobile",
+    "issue_area": "support",
+    "main_topic": "good_attention",
+    "customer_stage": "post_resolution",
+    "cluster_label": "Atención y soluciones geniales, clientes encantados",
+    "review_count": 14,
+    "avg_rating": 5.0,
+    "avg_severity_score": 1.0,
+    "impact_score": 8.41,
+    "priority_rank": 25,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-711-5bf287",
+      "google_reviews:gm-granada-743-5bf287",
+      "google_reviews:gm-granada-1918-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-711-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Quiero expresar mi agradecimiento al trabajador de esta tienda por su ayuda excepcional. Me ayudó a resolver rápidamente un problema con atención al cliente de Masmovil relacionado con un duplicado de SIM y sus restricciones. Fue muy amable y atento en todo momento, lo que hizo que la experiencia fuera mucho más sencilla y agradable. Su profesionalismo realmente marcó la diferencia. ¡Recomiendo esta tienda sin duda!",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-743-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Excelente trabajo por parte del profesional llamado Félix, vinimos con un problema de la anterior compañía Movistar y nos dio una solución genial. Ahora nos hemos cambiado todos los miembros de la familia a Pepephone. Y esperemos que el trato sea siendo igual.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2024-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1918-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Gracias , Sofía,por ser tan profesional y amable, así solucionado todas las dudas que tenía, y resuelta la tarifa y el duplicado de tarjeta, estoy encantada ,por el servicio prestado , Sofía es la mejor. Sin duda volveremos siempre. Gracias.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-09-25",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "6919c19e-2e38-4a18-b4c1-04c6cf88e0ea",
+      "cluster_id": "c-maslife-good_attention-post_resolution",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "CX",
+      "title": "Preguntas frecuentes sobre duplicado de SIM y tarifas",
+      "description": "",
+      "generated_content": "Pregunta: ¿Qué debo hacer si necesito un duplicado de mi tarjeta SIM o tengo dudas sobre mi tarifa?\nRespuesta: Si necesitas un duplicado de tarjeta SIM o tienes consultas sobre tu tarifa, puedes acudir a cualquiera de nuestras tiendas. Nuestros profesionales están capacitados para resolver estas incidencias de forma rápida y amable, asegurando que tu experiencia sea lo más sencilla y agradable posible.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:18.577469Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "edff846a-fa18-420d-83da-b74014308c6b",
+      "cluster_id": "c-maslife-good_attention-post_resolution",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy para destacar la atención personalizada",
+      "description": "",
+      "generated_content": "En nuestras tiendas, te ofrecemos una atención excepcional para resolver todas tus dudas y gestiones, como duplicados de SIM o consultas sobre tarifas. ¡Ven y descubre la diferencia de un servicio profesional y cercano!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:18.577469Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "8dcf7b15-2cea-4f70-a4cb-b02c84f7639f",
+      "cluster_id": "c-maslife-good_attention-post_resolution",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Gancho publicitario para destacar la atención al cliente",
+      "description": "",
+      "generated_content": "¡Soluciones geniales y atención que marca la diferencia! Tu tranquilidad es nuestra prioridad.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:18.577469Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "1aabd3ae-0f6c-45bc-9e22-1be93d47887a",
+      "cluster_id": "c-maslife-good_attention-post_resolution",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "retail",
+      "title": "Reconocimiento y formación continua para el personal de tienda",
+      "description": "Identificar y reconocer públicamente a los empleados que brindan un servicio excepcional (como Félix y Sofía) y utilizar sus casos como ejemplo para formar al resto del personal en la resolución de incidencias comunes (duplicado de SIM, tarifas, cambio de compañía) con un enfoque en la amabilidad y profesionalidad.",
+      "generated_content": "",
+      "why_now": "Se han identificado 14 reseñas positivas en 12 meses destacando la atención y soluciones geniales, con un rating medio de 5.0. Es el momento de capitalizar este éxito y replicarlo.",
+      "expected_impact": "Incremento en la satisfacción del cliente, mejora de la reputación de la marca y fidelización de clientes.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:18.577469Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

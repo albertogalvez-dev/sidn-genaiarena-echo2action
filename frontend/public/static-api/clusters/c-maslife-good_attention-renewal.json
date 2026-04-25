@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-renewal",
+    "brand": "MASLIFE",
+    "service_type": "mobile",
+    "issue_area": "sales",
+    "main_topic": "good_attention",
+    "customer_stage": "renewal",
+    "cluster_label": "Atención amable y eficiente en renovación de móvil",
+    "review_count": 9,
+    "avg_rating": 4.89,
+    "avg_severity_score": 1.0,
+    "impact_score": 7.06,
+    "priority_rank": 34,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-1096-5bf287",
+      "google_reviews:gm-granada-2879-5bf287",
+      "google_reviews:gm-granada-1934-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-1096-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 4,
+      "review_text": "Fui a hacer un renuevo de móvil y la gestión fue impecable, en dos días tenía el teléfono y allí mismo me pasaron todos los datos. A destacar la amabilidad de Alfonso.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2879-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Muy bien , he renovado mi terminal con Yoigo en escaso 4 min , me dijeron que solo suelen tener en disponibilidad OPPO , Samsung , Apple y Xiaomi ...persona que me atendió , fue muy atenta y me ofreció un seguro para mi terminal 🙂…",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Maracena",
+      "review_date": "2021-04-24",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1934-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Fui a renovar mi móvil y me ha atendido Sofía, muy paciente y agradable a pesar de que estaba a tope de gente intentaba atender y estar pendiente a todos con una sonrisa,muy contento con la compra",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-08-26",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "a24f1022-dcd7-4712-b151-7fbde8c5f08b",
+      "cluster_id": "c-maslife-good_attention-renewal",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "CX",
+      "title": "Proceso de renovación de móvil",
+      "description": "",
+      "generated_content": "Pregunta: ¿Cómo es el proceso de renovación de móvil y cuánto tiempo tarda?\nRespuesta: El proceso de renovación de móvil es rápido y eficiente. En muchos casos, la gestión se completa en pocos minutos, y la entrega del nuevo terminal puede realizarse en un plazo de dos días. Además, ofrecemos la transferencia de datos para que no pierdas nada de tu anterior dispositivo.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:20.848194Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "d7dabb8a-3c0f-42a9-9e98-d0e897a47e74",
+      "cluster_id": "c-maslife-good_attention-renewal",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy en web/app para renovación",
+      "description": "",
+      "generated_content": "Destaca la rapidez y facilidad del proceso de renovación de móvil. Menciona la posibilidad de transferencia de datos y la atención personalizada. Ejemplo: 'Renueva tu móvil en minutos y llévate tu nuevo dispositivo en 48h. Disfruta de una atención amable y eficiente, con transferencia de datos incluida. ¡Pregunta por nuestros modelos disponibles!'",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:20.848194Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "6cfe5ebf-e9c3-4c1a-aa75-541435563e21",
+      "cluster_id": "c-maslife-good_attention-renewal",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Gancho publicitario para renovación",
+      "description": "",
+      "generated_content": "Renueva tu móvil rápido y fácil. ¡Atención amable garantizada!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:20.848194Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "2cb9589c-b043-4fcc-9d64-8da2e347c862",
+      "cluster_id": "c-maslife-good_attention-renewal",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Reconocimiento y formación en atención al cliente",
+      "description": "Implementar un programa de reconocimiento para los empleados que demuestran amabilidad y eficiencia en el proceso de renovación de móviles, como Alfonso y Sofía. Fomentar la formación continua en habilidades de atención al cliente, paciencia y resolución de dudas, especialmente en momentos de alta afluencia.",
+      "generated_content": "",
+      "why_now": "El cluster muestra un alto nivel de satisfacción (4.89) con la atención recibida durante la renovación, destacando la amabilidad y eficiencia. Es crucial capitalizar esta fortaleza y asegurar que se mantenga.",
+      "expected_impact": "Mantener y mejorar la alta satisfacción del cliente en el proceso de renovación, fidelizar al cliente y generar recomendaciones positivas.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:20.848194Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "week": "2025-04-23",
+    "label": "2025-04-23",
+    "positive": 96.1,
+    "neutral": 1.4,
+    "negative": 2.5,
+    "total": 569
+  },
+  {
+    "week": "2025-05-28",
+    "label": "2025-05-28",
+    "positive": 90.9,
+    "neutral": 0.9,
+    "negative": 8.2,
+    "total": 89
+  },
+  {
+    "week": "2025-06-27",
+    "label": "2025-06-27",
+    "positive": 94.6,
+    "neutral": 2.3,
+    "negative": 3.1,
+    "total": 103
+  },
+  {
+    "week": "2025-07-27",
+    "label": "2025-07-27",
+    "positive": 93.9,
+    "neutral": 0.7,
+    "negative": 5.4,
+    "total": 78
+  },
+  {
+    "week": "2025-08-26",
+    "label": "2025-08-26",
+    "positive": 96.3,
+    "neutral": 1.9,
+    "negative": 1.8,
+    "total": 67
+  },
+  {
+    "week": "2025-09-25",
+    "label": "2025-09-25",
+    "positive": 86.0,
+    "neutral": 1.5,
+    "negative": 12.5,
+    "total": 46
+  },
+  {
+    "week": "2025-10-25",
+    "label": "2025-10-25",
+    "positive": 93.0,
+    "neutral": 0.7,
+    "negative": 6.3,
+    "total": 27
+  },
+  {
+    "week": "2025-11-24",
+    "label": "2025-11-24",
+    "positive": 94.0,
+    "neutral": 1.9,
+    "negative": 4.1,
+    "total": 38
+  },
+  {
+    "week": "2025-12-24",
+    "label": "2025-12-24",
+    "positive": 89.6,
+    "neutral": 0.6,
+    "negative": 9.8,
+    "total": 31
+  },
+  {
+    "week": "2026-01-23",
+    "label": "2026-01-23",
+    "positive": 79.6,
+    "neutral": 1.7,
+    "negative": 18.7,
+    "total": 26
+  },
+  {
+    "week": "2026-02-22",
+    "label": "2026-02-22",
+    "positive": 92.1,
+    "neutral": 0.7,
+    "negative": 7.2,
+    "total": 59
+  },
+  {
+    "week": "2026-03-24",
+    "label": "2026-03-24",
+    "positive": 87.9,
+    "neutral": 0.7,
+    "negative": 11.4,
+    "total": 114
+  },
+  {
+    "week": "2026-03-26",
+    "label": "2026-03-26",
+    "positive": 92.3,
+    "neutral": 1.6,
+    "negative": 6.1,
+    "total": 11
+  },
+  {
+    "week": "2026-04-02",
+    "label": "2026-04-02",
+    "positive": 82.5,
+    "neutral": 2.7,
+    "negative": 14.8,
+    "total": 27
+  },
+  {
+    "week": "2026-04-09",
+    "label": "2026-04-09",
+    "positive": 76.9,
+    "neutral": 0.8,
+    "negative": 22.3,
+    "total": 16
+  },
+  {
+    "week": "2026-04-16",
+    "label": "2026-04-16",
+    "positive": 89.4,
+    "neutral": 1.1,
+    "negative": 9.5,
+    "total": 22
+  },
+  {
+    "week": "2026-04-17",
+    "label": "2026-04-17",
+    "positive": 70.8,
+    "neutral": 2.2,
+    "negative": 27.0,
+    "total": 10
+  },
+  {
+    "week": "2026-04-18",
+    "label": "2026-04-18",
+    "positive": 77.3,
+    "neutral": 3.1,
+    "negative": 19.6,
+    "total": 11
+  },
+  {
+    "week": "2026-04-19",
+    "label": "2026-04-19",
+    "positive": 66.5,
+    "neutral": 2.1,
+    "negative": 31.4,
+    "total": 19
+  },
+  {
+    "week": "2026-04-20",
+    "label": "2026-04-20",
+    "positive": 73.7,
+    "neutral": 1.6,
+    "negative": 24.7,
+    "total": 24
+  },
+  {
+    "week": "2026-04-21",
+    "label": "2026-04-21",
+    "positive": 58.7,
+    "neutral": 3.1,
+    "negative": 38.2,
+    "total": 16
+  },
+  {
+    "week": "2026-04-23",
+    "label": "2026-04-23",
+    "positive": 69.6,
+    "neutral": 0.6,
+    "negative": 29.8,
+    "total": 20
+  }
+]

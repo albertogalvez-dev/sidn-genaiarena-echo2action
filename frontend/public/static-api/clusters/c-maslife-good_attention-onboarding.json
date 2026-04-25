@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-onboarding",
+    "brand": "MASLIFE",
+    "service_type": "mobile",
+    "issue_area": "store_experience",
+    "main_topic": "good_attention",
+    "customer_stage": "onboarding",
+    "cluster_label": "Sofía es genial configurando móviles y ayudando a mayores",
+    "review_count": 6,
+    "avg_rating": 5.0,
+    "avg_severity_score": 1.0,
+    "impact_score": 5.89,
+    "priority_rank": 36,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-1912-5bf287",
+      "google_reviews:gm-granada-1938-5bf287",
+      "google_reviews:gm-granada-1943-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-1912-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Sofia la chica de la tienda de Alcampo Granada de la tienda MASLIFE , es increíble me ha puesto en marcha la tarjeta con los datos de MASMOVIL cuando por teléfono ninguno de los gestores supieron indicarme cómo hacerlo. Le estoy muy agradecido por su tiempo y sus ganas de trabajar.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-11-24",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1938-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Me ha atendido Sofía, es muy simpática y agradable sobre todo con personas mayores como yo que no sabemos configurar nada, me ha ayudado a configurar mi nuevo móvil. Gracias",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-06-27",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1943-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Me atendió Sofía y encantada, me configuró todo en el teléfono y fue muy amable, se preocupó por qué tuviera todo. Muy recomendable",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-05-28",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "b1d35375-8558-4851-baa3-8774b74a3c32",
+      "cluster_id": "c-maslife-good_attention-onboarding",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "CX",
+      "title": "Configuración de móvil para personas mayores",
+      "description": "",
+      "generated_content": "Pregunta: ¿Ofrecen ayuda para configurar un nuevo móvil, especialmente si soy mayor y no tengo mucha experiencia?\nRespuesta: Sí, en nuestras tiendas contamos con personal como Sofía, que se dedica a ayudar a todos nuestros clientes, especialmente a personas mayores, a configurar sus nuevos móviles y tarjetas SIM. Queremos que disfrutes de tu nuevo dispositivo sin complicaciones.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:23.032014Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "99fca954-4d68-40e2-96f1-463709006d58",
+      "cluster_id": "c-maslife-good_attention-onboarding",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de copy en web/app sobre soporte onboarding",
+      "description": "",
+      "generated_content": "Destacar la ayuda personalizada en tienda para la configuración de dispositivos, mencionando la facilidad para personas mayores. Ejemplo: '¿Nuevo móvil? Te ayudamos a configurarlo en tienda. ¡Sin complicaciones, especialmente si no eres un experto en tecnología!'",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:23.032014Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "db05a9dc-0809-4707-bac0-0cf3822e15e5",
+      "cluster_id": "c-maslife-good_attention-onboarding",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Anuncio de ayuda en configuración",
+      "description": "",
+      "generated_content": "Configuramos tu móvil gratis en tienda. ¡Fácil y rápido!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:23.032014Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "78dc2742-5aee-438c-b053-575ed3425a63",
+      "cluster_id": "c-maslife-good_attention-onboarding",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Programa de 'Embajadores de Onboarding'",
+      "description": "Identificar y formar a empleados como Sofía que demuestran una habilidad excepcional para guiar a clientes, especialmente a personas mayores, durante el proceso de onboarding y configuración de dispositivos. Reconocer y premiar a estos empleados para incentivar la replicación de estas buenas prácticas.",
+      "generated_content": "",
+      "why_now": "El cluster muestra un patrón claro de clientes satisfechos con la ayuda personalizada en tienda, especialmente para la configuración de móviles y para personas mayores. Es una oportunidad para capitalizar esta experiencia positiva.",
+      "expected_impact": "Aumento de la satisfacción del cliente en el proceso de onboarding, mejora de la percepción de la marca como cercana y de ayuda, y potencial reducción de consultas a soporte telefónico.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:23.032014Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

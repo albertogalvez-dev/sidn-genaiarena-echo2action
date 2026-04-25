@@ -1,0 +1,126 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-good_attention-support",
+    "brand": "MASLIFE",
+    "service_type": "billing",
+    "issue_area": "support",
+    "main_topic": "good_attention",
+    "customer_stage": "support",
+    "cluster_label": "Atención excelente que resuelve problemas y fideliza",
+    "review_count": 5,
+    "avg_rating": 5.0,
+    "avg_severity_score": 1.0,
+    "impact_score": 5.26,
+    "priority_rank": 35,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-3370-5bf287",
+      "google_reviews:gm-granada-1753-5bf287",
+      "google_reviews:gm-granada-2407-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "low",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-3370-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "He estado en la nueva tienda de Yoigo en Motril y me ha atendido Victoria muy amablemente me ha resuelto todos los problemas que tenía con mi factura ,volveré sin duda 😊…",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Motril",
+      "review_date": "2025-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-1753-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Laura es MARAVILLOSA,gracias por bajarme la factura,te tengo muchísimo cariño y aprecio por lo buena persona que eres. Siempre me vas a tener como clienta.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2024-04-23",
+      "severity": "low"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2407-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 5,
+      "review_text": "Jesús me ha ayudado a resolver un problema con mi factura cuando nadie me ayudaba a arreglarlo",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-04-23",
+      "severity": "low"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "6bf45c56-1be1-48fa-8666-0a4b8209cb7e",
+      "cluster_id": "c-maslife-good_attention-support",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "soporte",
+      "title": "Preguntas Frecuentes sobre Facturación",
+      "description": "",
+      "generated_content": "Pregunta: ¿Qué hago si tengo problemas con mi factura?\nRespuesta: Si tienes algún problema con tu factura, puedes contactar con nuestro equipo de soporte. Nuestros agentes están capacitados para ayudarte a resolver cualquier incidencia y asegurar que tu factura sea correcta. Puedes visitar tu tienda Yoigo más cercana o contactar por teléfono.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:27.199651Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "422ff855-86aa-4f7c-8c57-ff203489c56a",
+      "cluster_id": "c-maslife-good_attention-support",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "marketing",
+      "title": "Mejora de Copy en Web/App",
+      "description": "",
+      "generated_content": "Texto actual: 'Resolvemos tus dudas de facturación.'\nNuevo texto sugerido: '¿Problemas con tu factura? En MasOrange, nuestros agentes como Victoria, Laura y Jesús te ayudarán a resolverlo amablemente y a bajar tu factura si es posible. ¡Tu satisfacción es nuestra prioridad!'",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:27.199651Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "182fe036-f2f3-452a-8113-4dab9b99af52",
+      "cluster_id": "c-maslife-good_attention-support",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Gancho para Anuncios",
+      "description": "",
+      "generated_content": "¡Facturas claras y atención que te entiende! Como Victoria, Laura y Jesús, resolvemos tus problemas.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:27.199651Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "b4e69d9d-1350-4397-b597-587e0fd05683",
+      "cluster_id": "c-maslife-good_attention-support",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Programa de Reconocimiento a Agentes",
+      "description": "Implementar un programa de reconocimiento para agentes de soporte (como Victoria, Laura y Jesús) que demuestran un nivel excepcional de amabilidad, resolución de problemas y fidelización de clientes. Esto podría incluir bonificaciones, menciones especiales o formación adicional.",
+      "generated_content": "",
+      "why_now": "Las reseñas destacan consistentemente la amabilidad y efectividad de agentes específicos en la resolución de problemas de facturación, lo que genera alta satisfacción y fidelidad. Es crucial capitalizar este impulso positivo.",
+      "expected_impact": "Aumento de la moral y motivación del equipo de soporte, mejora continua en la calidad del servicio, mayor fidelización de clientes y generación de reseñas positivas.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:27.199651Z",
+      "model_version": "action-v1"
+    }
+  ]
+}

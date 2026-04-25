@@ -1,0 +1,92 @@
+[
+  {
+    "nombre": "Tienda Orange Almuñécar",
+    "direccion_exacta": "Avenida Andalucia 24",
+    "localidad": "Almuñécar"
+  },
+  {
+    "nombre": "Tienda Orange CC Nevada",
+    "direccion_exacta": "Centro Comercial Nevada, Calle Hipócrates S/N, Local 11-11A",
+    "localidad": "Armilla"
+  },
+  {
+    "nombre": "Tienda Orange Atarfe",
+    "direccion_exacta": "Avenida de la Estación 1",
+    "localidad": "Atarfe"
+  },
+  {
+    "nombre": "Tienda Orange Baza",
+    "direccion_exacta": "Calle Jose De Mora 14",
+    "localidad": "Baza"
+  },
+  {
+    "nombre": "Tienda Orange Granada Calle Pedro Antonio De Alarcón",
+    "direccion_exacta": "Calle Pedro Antonio De Alarcon 37",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Tienda Orange Granada Calle Puentezuelas",
+    "direccion_exacta": "Calle Puentezuelas 10",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Tienda Orange Granada CC Alcampo",
+    "direccion_exacta": "Centro Comercial Alcampo, Carretera Nacional 323 127, Local 20",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Espacio Orange Granada Avenida Don Bosco",
+    "direccion_exacta": "Avenida Don Bosco 28, local 2",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Tienda Orange Granada Calle San Juan De Dios",
+    "direccion_exacta": "Calle San Juan De Dios 52",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Tienda Orange Granada CC Carrefour Ctra Armilla",
+    "direccion_exacta": "Centro Comercial Carrefour Granada, Carretera Armilla, Local 29",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Neksus Granada C Sagrada Familia",
+    "direccion_exacta": "Calle Sagrada Familia 20",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Neksus Granada Camino De Ronda",
+    "direccion_exacta": "Camino de Ronda 164",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Neksus Granada Ctra De La Sierra",
+    "direccion_exacta": "Crta de La Sierra 52",
+    "localidad": "Granada"
+  },
+  {
+    "nombre": "Tienda Orange Guadix",
+    "direccion_exacta": "Calle Obispo Medina Olmos 15 Bajo",
+    "localidad": "Guadix"
+  },
+  {
+    "nombre": "Tienda Orange Loja",
+    "direccion_exacta": "Avenida De Los Angeles 14",
+    "localidad": "Loja"
+  },
+  {
+    "nombre": "Neksus Maracena C Encrucijada",
+    "direccion_exacta": "Calle Encrucijada 11",
+    "localidad": "Maracena"
+  },
+  {
+    "nombre": "Tienda Orange Motril Plaza de la Aurora",
+    "direccion_exacta": "Plaza De la Aurora 1",
+    "localidad": "Motril"
+  },
+  {
+    "nombre": "Neksus Santa Fe C Cristobal Colon",
+    "direccion_exacta": "Calle Cristóbal Colón 3",
+    "localidad": "Santa Fe"
+  }
+]

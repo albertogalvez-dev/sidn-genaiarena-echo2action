@@ -1,0 +1,46 @@
+{
+  "store": {
+    "store_id": "maslife|baza|avenida-jose-de-mora-19",
+    "brand": "MASLIFE",
+    "brand_raw": "MASLIFE",
+    "store_family": "MASLIFE",
+    "store_name_raw": "MASLIFE: Telefonía y móviles",
+    "store_name_display": "MASLIFE Baza",
+    "store_name": "MASLIFE Baza",
+    "name": "MASLIFE Baza",
+    "marker_key": "maslife",
+    "address": "Avenida José de Mora 19",
+    "city": "Baza",
+    "province": "Granada",
+    "postal_code": "18800",
+    "phone": "958 70 32 31",
+    "latitude": 37.18450720720721,
+    "longitude": -3.5986,
+    "source_file": "granada_maslife_stores.csv",
+    "review_count": 0,
+    "avg_rating": null,
+    "avg_severity_score": null,
+    "severity": null,
+    "pct_negative": null,
+    "top_issue": null,
+    "top_issue_label": null
+  },
+  "reviews": [],
+  "insights_summary": {
+    "review_count": 0,
+    "negative_count": 0,
+    "pct_negative": null,
+    "avg_severity_score": null,
+    "severity": null,
+    "top_issue": null,
+    "top_issue_label": null,
+    "suggested_action": "Revisar las reseñas recientes de la tienda y responder primero los casos de mayor severidad."
+  },
+  "severity_split": {
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "top_topics": []
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "good_attention",
+    "n": 2405,
+    "pct_negative": 0.0,
+    "avg_rating": 4.99
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "good_price",
+    "n": 3,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "good_attention",
+    "n": 151,
+    "pct_negative": 0.0,
+    "avg_rating": 4.99
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "unexpected_charge",
+    "n": 3,
+    "pct_negative": 0.667,
+    "avg_rating": 2.33
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "good_price",
+    "n": 48,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "customer_support",
+    "main_topic": "good_attention",
+    "n": 34,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "long_wait",
+    "n": 4,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "bad_attention",
+    "n": 48,
+    "pct_negative": 0.979,
+    "avg_rating": 1.17
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "outage",
+    "n": 1,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "technician_visit",
+    "main_topic": "good_attention",
+    "n": 5,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "billing_error",
+    "n": 1,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "portability_issue",
+    "n": 1,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "not_resolved",
+    "n": 8,
+    "pct_negative": 0.75,
+    "avg_rating": 1.88
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "misleading_offer",
+    "n": 1,
+    "pct_negative": 1.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "not_resolved",
+    "n": 2,
+    "pct_negative": 0.5,
+    "avg_rating": 2.5
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "long_wait",
+    "n": 2,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "misleading_offer",
+    "n": 2,
+    "pct_negative": 0.5,
+    "avg_rating": 3.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "bad_attention",
+    "n": 3,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "call_center",
+    "main_topic": "unexpected_charge",
+    "n": 1,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "customer_support",
+    "main_topic": "billing_error",
+    "n": 1,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "physical_store",
+    "main_topic": "portability_issue",
+    "n": 1,
+    "pct_negative": 0.0,
+    "avg_rating": 5.0
+  },
+  {
+    "brand": "MASLIFE",
+    "touchpoint": "customer_support",
+    "main_topic": "unexpected_charge",
+    "n": 1,
+    "pct_negative": 1.0,
+    "avg_rating": 1.0
+  }
+]

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/warehouse/*.jsonl
+!data/warehouse/.gitkeep
+.DS_Store

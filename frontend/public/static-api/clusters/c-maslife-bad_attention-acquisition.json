@@ -1,0 +1,142 @@
+{
+  "cluster": {
+    "cluster_id": "c-maslife-bad_attention-acquisition",
+    "brand": "MASLIFE",
+    "service_type": "store",
+    "issue_area": "store_experience",
+    "main_topic": "bad_attention",
+    "customer_stage": "acquisition",
+    "cluster_label": "Mala atención, horarios confusos y dependientes poco amables",
+    "review_count": 6,
+    "avg_rating": 1.0,
+    "avg_severity_score": 3.0,
+    "impact_score": 22.709,
+    "priority_rank": 2,
+    "evidence_example_ids": [
+      "google_reviews:gm-granada-3021-5bf287",
+      "google_reviews:gm-granada-705-5bf287",
+      "google_reviews:gm-granada-2062-5bf287"
+    ],
+    "created_at": "2026-04-23T14:04:27.659794Z",
+    "model_version": "gemini-2.5-flash-lite",
+    "severity": "critical",
+    "touchpoint": "physical_store"
+  },
+  "evidence": [
+    {
+      "feedback_id": "google_reviews:gm-granada-3021-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "Anoche fue para preguntar para hacer una portabilidad,de paso tenía un paquete para celeritad ya que es punto de recogida .Eran las 20h 28' me acerco a la puerta y la dependienta me ve y sale corriendo apaga las luces para que me vaya.Le toco en la puerta me indica que está cerrado,le insisto se acerca me abre una pequeña raja de la puerta y me dice que ya está cerrado ,que ya mañana. Pues ya no es necesario acabo de hacer mi portabilidad con otro operador y por el contrari o han sido muy amables y no me han cerrado la puerta en las narices",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Santa Fe",
+      "review_date": "2025-04-23",
+      "severity": "critical"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-705-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "Llego a las 13:20 y no me atiende En el cartel dice claramente 13:25 Llevo tres semanas buscando un horario de venir a hacer la portabilidad. Tendre que contratar otra compañia No me quizo atender porque saque foto al horario. En google maps aparece que cierran 13:30. Corregirlo porfavor",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2025-04-23",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "google_reviews:gm-granada-2062-5bf287",
+      "brand": "MASLIFE",
+      "source": "google_reviews",
+      "rating": 1,
+      "review_text": "La chica en el mostrador con 160cm piensa que es una reina, pero realmente una malafolla granadina, quien hablaba 15 minutos con sus amigos, mientras yo estaba esperando a mi turno. Cero veces me ha preguntado que quiere.",
+      "location_name": "MASLIFE: Telefonía y móviles",
+      "city": "Granada",
+      "review_date": "2019-04-25",
+      "severity": "high"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "3cb2b087-ff25-4fc6-a835-b98e6af464fd",
+      "cluster_id": "c-maslife-bad_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "faq",
+      "business_area_owner": "marketing",
+      "title": "Horarios de atención y disponibilidad",
+      "description": "",
+      "generated_content": "Pregunta: ¿Cuáles son los horarios de atención de las tiendas MASLIFE y cómo puedo asegurarme de que estarán abiertas cuando visite?\nRespuesta: Los horarios de atención pueden variar. Te recomendamos verificar los horarios actualizados en Google Maps o contactar directamente con la tienda antes de tu visita para evitar inconvenientes. En caso de duda, puedes consultar nuestra web oficial para la información más reciente.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 1,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:11.845859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "a69d4f12-0ce8-4808-b691-6c4def5e48d1",
+      "cluster_id": "c-maslife-bad_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "copy_improvement",
+      "business_area_owner": "retail",
+      "title": "Mejora de la información de horarios en puntos de venta",
+      "description": "",
+      "generated_content": "Asegúrate de que los horarios de apertura y cierre de todas las tiendas MASLIFE estén claramente visibles y actualizados tanto en la puerta del establecimiento como en Google Maps y nuestra página web. Indica claramente la hora de cierre, sin ambigüedades, para evitar confusiones como 'cierran a las 13:25' o 'cierran a las 20h 28'.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 2,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:11.845859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "167b3057-6b8e-4027-a03d-986ed968d3c9",
+      "cluster_id": "c-maslife-bad_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "ad_hook",
+      "business_area_owner": "marketing",
+      "title": "Atención rápida y amable",
+      "description": "",
+      "generated_content": "¡Portabilidad fácil y atención que te entiende!",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 3,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:11.845859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "ea849bd8-ab8f-4afe-8c92-9ff4363500d9",
+      "cluster_id": "c-maslife-bad_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "cx_recommendation",
+      "business_area_owner": "CX",
+      "title": "Formación en atención al cliente y gestión de horarios",
+      "description": "Implementar un programa de formación intensivo para el personal de tienda enfocado en la amabilidad, la escucha activa y la gestión eficiente del tiempo. Incluir módulos sobre cómo manejar situaciones de cierre, cómo comunicar los horarios de forma clara y cómo atender a los clientes incluso en los últimos minutos antes del cierre.",
+      "generated_content": "",
+      "why_now": "La severidad media del cluster es 3.0 y el rating medio es 1.0, indicando una experiencia de cliente muy negativa en el punto de adquisición. Las reseñas mencionan explícitamente la falta de amabilidad y la confusión con los horarios.",
+      "expected_impact": "Mejora de la experiencia del cliente en el punto de venta, reducción de las quejas relacionadas con la atención y los horarios, y aumento de la probabilidad de completar procesos de portabilidad en tienda.",
+      "priority_rank": 4,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:11.845859Z",
+      "model_version": "action-v1"
+    },
+    {
+      "action_id": "6c79b329-6252-4157-8f8e-c88d1dd420b8",
+      "cluster_id": "c-maslife-bad_attention-acquisition",
+      "brand": "MASLIFE",
+      "action_type": "public_reply",
+      "business_area_owner": "CX",
+      "title": "Respuesta pública a reseñas negativas sobre atención y horarios",
+      "description": "",
+      "generated_content": "Lamentamos sinceramente la experiencia negativa que has tenido en nuestra tienda. Entendemos tu frustración por la falta de atención y la confusión con los horarios. Estamos tomando medidas para mejorar la formación de nuestro personal y asegurar que la información de horarios sea clara y precisa. Agradecemos tus comentarios, nos ayudan a mejorar.",
+      "why_now": "",
+      "expected_impact": "",
+      "priority_rank": 5,
+      "status": "new",
+      "created_at": "2026-04-23T14:08:11.845859Z",
+      "model_version": "action-v1"
+    }
+  ]
+}
